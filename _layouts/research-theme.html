@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<nav class="theme-back" aria-label="Research navigation">
+  <a href="{{ '/research/' | relative_url }}">All research themes</a>
+</nav>
+
+<article class="card theme-article">
+  <p class="theme-lead">{{ page.summary | escape }}</p>
+  {{ content }}
+</article>

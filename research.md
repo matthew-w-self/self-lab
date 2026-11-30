@@ -4,40 +4,14 @@ title: Research
 permalink: /research/
 ---
 
-<div class="research-grid">
-  <div class="research-box">
-    <h2>Visual Processing</h2>
-    <p>
-      We investigate how visual cortex represents sensory input, contextual information,
-      and task-relevant features, with a focus on early visual areas and their interactions
-      with higher cortical regions.
-    </p>
-  </div>
-
-  <div class="research-box">
-    <h2>Top-down Feedback</h2>
-    <p>
-      A central goal of the lab is to understand how higher brain areas influence sensory cortex
-      through feedback and recurrent interactions, carrying contextual and predictive signals.
-    </p>
-  </div>
-
-  <div class="research-box">
-    <h2>Prediction and Internal Models</h2>
-    <p>
-      We study how the brain uses prior knowledge and learned regularities to generate predictions
-      about incoming sensory information, and how these signals are represented in early visual cortex.
-    </p>
-  </div>
-
-  <div class="research-box">
-    <h2>Neural Population Dynamics</h2>
-    <p>
-      Using electrophysiology, imaging, and computational approaches, we investigate how information
-      is encoded across neural populations and how these representations evolve over time.
-    </p>
-  </div>
+<div class="card research-intro">
+  <p>We study how the brain uses context and past experience to interpret what we see, and how it retrieves what we remember. Our work combines behavioural experiments with neural recordings, imaging, and circuit manipulation.</p>
 </div>
+
+<section class="research-themes" aria-labelledby="research-themes-heading">
+  <h2 id="research-themes-heading">Research themes</h2>
+  {% include research-themes.html %}
+</section>
 
 <div class="card">
   <h2>Publications</h2>
