@@ -4,28 +4,21 @@ title: Self Lab
 permalink: /
 ---
 
-<div class="card">
-  <h2>About the Lab</h2>
+<section class="card research-intro" aria-labelledby="lab-intro-heading">
+  <h2 id="lab-intro-heading">How does the brain make sense of what we see?</h2>
   <p>
-    We study the neural mechanisms of perception, cognition, and behaviour,
-    with a particular focus on visual processing, top-down influences, memory, and neural population dynamics.
+    We are a neuroscience lab in the School of Psychology &amp; Neuroscience at the University of Glasgow.
+    We study how the brain separates objects from their surroundings, how it uses context to interpret partly hidden scenes,
+    and how the human hippocampus brings past experiences back to mind.
   </p>
   <p>
-    Our work combines systems neuroscience, computational analysis, behaviour, and experimental methods
-    including electrophysiology, imaging, and circuit manipulation.
+    We combine behavioural experiments with electrophysiology, two-photon imaging, and optogenetics in the visual system,
+    and use intracranial recordings to study memory in humans.
   </p>
-  <p>
-    We aim to understand how the brain uses sensory input, internal models, and recurrent processing
-    to build robust representations of the world.
-  </p>
-</div>
+</section>
 
-<div class="card">
-  <h2>Current Themes</h2>
-  <ul>
-    <li>Visual cortical processing and contextual modulation</li>
-    <li>Top-down feedback and predictive signals</li>
-    <li>Neural population coding and dynamics</li>
-    <li>Interactions between perception, memory, and behaviour</li>
-  </ul>
-</div>
+<section class="research-themes" aria-labelledby="home-themes-heading">
+  <h2 id="home-themes-heading">Research themes</h2>
+  {% include research-themes.html %}
+  <p class="research-overview-link"><a href="{{ '/research/' | relative_url }}">Research overview and publications</a></p>
+</section>

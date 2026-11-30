@@ -1,0 +1,9 @@
+{% assign themes = site.pages | where: "research_theme", true | sort: "theme_order" %}
+<div class="research-grid">
+  {% for theme in themes %}
+    <article class="research-box">
+      <h3><a href="{{ theme.url | relative_url }}">{{ theme.title | escape }}</a></h3>
+      <p>{{ theme.summary | escape }}</p>
+    </article>
+  {% endfor %}
+</div>
